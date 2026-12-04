@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Jarek
-- 👀 Interested in mobile app and backend development
+- 👀 Mobile apps and backend development enthusiast
 - ❤️ Favorite technologies: Flutter and Laravel 
 - 🌱 Current focus: Laravel for Go 
 - 🤝 Open to part-time collaborations
