@@ -1,8 +1,8 @@
 - 👋 Hi, I’m Jarek
-- 👀 I’m interested in mobile apps and backend
-- 🧑‍💻 basic knowledge about PHP and Laravel 
-- 🌱 I’m currently learning Sveltekit 
-- 💞️ I’m looking to collaborate only part-time
+- 👀 Interested in mobile app and backend development
+- ❤️ Favorite technologies: Flutter and Laravel 
+- 🌱 Current focus: Laravel for Go 
+- 🤝 Open to part-time collaborations
 
 <!---
 jarek4/jarek4 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
